@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "SNA Application in HR Analytics: Enron Email Network"
+abstract: "A social network analysis of the public Enron email corpus from an HR perspective, moving from organization-wide communication patterns to individual roles and a node-removal simulation."
+authors:
+  - family-names: Kim
+    given-names: Yechan
+    alias: Sean Kim
+repository-code: "https://github.com/yechansota/SNA_Enron_Bigdata_HR_Analysis"
+license: MIT
+keywords:
+  - social network analysis
+  - HR analytics
+  - organizational network analysis
+  - Enron email corpus
